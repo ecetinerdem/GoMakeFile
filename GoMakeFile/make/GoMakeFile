@@ -1,0 +1,6 @@
+myprogram: main.go 
+    go build -o myprogram main.go
+
+hello:
+    echo "hey bro"
+    echo "hello!"
